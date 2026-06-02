@@ -1,3 +1,4 @@
+
 public class Constrtypes {
     int a, b, c;
 

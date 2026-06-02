@@ -1,3 +1,4 @@
+// package src.JAVAPgms;
 public class VarTypes {
     int rollNum;
     String name;
